@@ -1,6 +1,5 @@
 # PsychiatricAnalysis
 
-{
   "original_text": "The raw clinical note text as extracted from the source file, before any augmentation (e.g., before appending diagnosis code descriptions).",
   "note": "The clinical note text used as the base input for processing. In your pipeline this is typically identical to original_text (the note body) before augmentation.",
   "note_advanced": "The augmented model input text: the note content plus the concatenated code-description catalog (whole_desc) appended to the end, providing the label-space descriptions as context for the seq2seq model.",
@@ -18,4 +17,3 @@
   "Age": "Patient age in years computed as (2023 - birth_year) in your preprocessing.",
   "age": "Patient age in years (integer). Same semantics as Age; appears in different casing depending on which stage produced the record.",
   "text": "A deduplication counter dictionary keyed by note text; used internally to count repeated notes (not typically part of the final dataset record unless explicitly exported)."
-}
